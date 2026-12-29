@@ -11,7 +11,6 @@ function App(): React.JSX.Element {
   return (
     <>
       <h1>Backend: {status}</h1>
-      {/* keep or delete the template's existing content below */}
     </>
   )
 }
