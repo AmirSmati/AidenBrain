@@ -1,13 +1,12 @@
-
-
 import { useEffect, useState } from 'react'
 
-function App() {
+function App(): React.JSX.Element {
   const [status, setStatus] = useState('checking...')
   useEffect(() => {
-    window.api.health()
+    window.api
+      .health()
       .then((data) => setStatus(data.status))
-      .catch(()=> setStatus("offline"))
+      .catch(() => setStatus('offline'))
   }, [])
   return (
     <>

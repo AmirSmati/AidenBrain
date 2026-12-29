@@ -50,10 +50,11 @@ app.whenReady().then(() => {
   })
 
   // IPC test
-  ipcMain.handle('backend:health', async () => { // this is the import in preload, this gets invoked with invoke
+  ipcMain.handle('backend:health', async () => {
+    // this is the import in preload, this gets invoked with invoke
     const res = await fetch('http://127.0.0.1:8765/health')
     return await res.json()
-})
+  })
 
   createWindow()
 

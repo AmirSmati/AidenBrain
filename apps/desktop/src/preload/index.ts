@@ -1,9 +1,9 @@
-import { contextBridge, ipcRenderer} from 'electron'
+import { contextBridge, ipcRenderer } from 'electron'
 import { electronAPI } from '@electron-toolkit/preload'
 
 // Custom APIs for renderer
 const api = {
-  health : () => ipcRenderer.invoke('backend:health')
+  health: () => ipcRenderer.invoke('backend:health')
 }
 
 // Use `contextBridge` APIs to expose Electron APIs to
